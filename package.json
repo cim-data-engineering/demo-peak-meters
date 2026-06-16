@@ -1,0 +1,22 @@
+{
+  "name": "peak-meter-example",
+  "version": "1.0.0",
+  "description": "Fetch aggregated meter history from the CIM PEAK API and export to CSV.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "peak-meters": "bin/peak-meters.js"
+  },
+  "scripts": {
+    "start": "node bin/peak-meters.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "dotenv": "^16.4.5"
+  }
+}
